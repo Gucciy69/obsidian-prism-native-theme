@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="88" height="88" alt="Obsidian Prism Native Logo" />
+<img src="assets/logo.svg" width="88" height="88" alt="Obsidian Prism Native Theme Logo" />
 
-# Obsidian Prism Native
+# Obsidian Prism Native Theme
 
 **Google Antigravity 纯原生光学棱镜主题插件（免改安装包 · 零 CDP 注入 · 随更新不失效）**
 
@@ -32,19 +32,19 @@
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/Gucciy69/obsidian-prism-native.git "$HOME\.gemini\config\plugins\obsidian-prism-native"
+git clone https://github.com/Gucciy69/obsidian-prism-native-theme.git "$HOME\.gemini\config\plugins\obsidian-prism-native-theme"
 ```
 
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/Gucciy69/obsidian-prism-native.git ~/.gemini/config/plugins/obsidian-prism-native
+git clone https://github.com/Gucciy69/obsidian-prism-native-theme.git ~/.gemini/config/plugins/obsidian-prism-native-theme
 ```
 
 ### 启用主题 / Apply Theme
 
 1. 安装后插件会自动加载（若未立即显示，刷新界面或重启一次 Antigravity 桌面客户端）。
-2. 打开 **Settings > Appearance > Preset**（或在 **Plugins > Installed > Obsidian Prism Native > Themes** 中点击 **Apply**），选择 **`Obsidian Prism`** 或 **`Obsidian Prism Warm`**。
+2. 打开 **Settings > Appearance > Preset**（或在 **Plugins > Installed > Obsidian Prism Native Theme > Themes** 中点击 **Apply**），选择 **`Obsidian Prism`** 或 **`Obsidian Prism Warm`**。
 3. 切换系统/应用深浅模式时，会自动在对应的冷色套组或暖色套组之间平滑配对切换。
 
 ---
@@ -52,7 +52,7 @@ git clone https://github.com/Gucciy69/obsidian-prism-native.git ~/.gemini/config
 ## 目录结构 / Layout
 
 ```text
-obsidian-prism-native/
+obsidian-prism-native-theme/
 ├── plugin.json
 ├── assets/
 │   ├── logo.svg
