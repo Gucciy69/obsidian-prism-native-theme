@@ -20,10 +20,10 @@
   | :--- | :--- | :--- | :--- |
   | **`Obsidian Prism`** | **Obsidian Dark**（`#0B0B0E` / `#669DF6`） | **Daylight Crystal**（`#F4F7FB` / `#2563EB`） | 冷调黑曜石 × 白昼冷晶，钴蓝 / 棱镜青 / 紫 / 琥珀光谱 |
   | **`Obsidian Prism Warm`** | **Warm Charcoal**（`#141413` / `#D97757`） | **Warm Alabaster**（`#F6F4EE` / `#B8512D`） | 暖炭玄岩 × 暖白画册，低蓝光陶土与琥珀金 |
-- **克制柔和的三层纯 SVG 光学壁纸**（支持 `prefers-reduced-motion` 自动静止动画）：
-  - **首页（`wallpapers.home`）**：切面水晶棱镜 + 呼吸地平线光晕 + 光谱折射光线。
-  - **对话区（`wallpapers.chat`）**：低饱和 `conv-aura` 边缘呼吸光晕，正文与代码块保持清晰易读。
-  - **阅读栏（`wallpapers.chatColumn`）**：自适应宽度的两侧光学棱镜竖向细轨 + 输入框顶边彩虹折射线。
+- **克制柔和的三层光学壁纸**：
+  - **首页（`wallpapers.home`）**：还原原版等宽字符云矩阵 + 柔和光学星云微光 + 细腻水波纹涟漪（无缝循环动态 WebP）。
+  - **对话区（`wallpapers.chat`）**：低饱和 `conv-aura` 边缘呼吸光晕，正文与代码块保持清晰易读（纯 SVG，支持 `prefers-reduced-motion`）。
+  - **阅读栏（`wallpapers.chatColumn`）**：自适应宽度的两侧光学棱镜竖向细轨 + 输入框顶边彩虹折射线（纯 SVG，支持 `prefers-reduced-motion`）。
 
 ---
 
@@ -56,7 +56,7 @@ obsidian-prism-native-theme/
 ├── plugin.json
 ├── assets/
 │   ├── logo.svg
-│   ├── home-{obsidian-dark,warm-charcoal,daylight-crystal,warm-alabaster}.svg
+│   ├── home-{obsidian-dark,warm-charcoal,daylight-crystal,warm-alabaster}.webp
 │   ├── chat-{obsidian-dark,warm-charcoal,daylight-crystal,warm-alabaster}.svg
 │   └── chat-column-{obsidian-dark,warm-charcoal,daylight-crystal,warm-alabaster}.svg
 └── themes/

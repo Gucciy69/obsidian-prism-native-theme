@@ -44,9 +44,9 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-obsidian-dark.svg",
+      "src": "assets/home-obsidian-dark.webp",
       "rendering": "auto",
-      "opacity": 0.72
+      "opacity": 0.9
     },
     "chat": {
       "src": "assets/chat-obsidian-dark.svg",

@@ -1,8 +1,8 @@
 {
   "name": "obsidian-prism-native-theme",
   "displayName": "Obsidian Prism Native Theme",
-  "version": "1.1.0",
-  "description": "Pure-native Google Antigravity UI theme plugin inspired by Obsidian Prism: 4 paired Dark & Light themes (Obsidian Dark, Warm Charcoal, Daylight Crystal, Warm Alabaster), WCAG AA syntax palettes, animated optical prism Home wallpapers, subtle conv-aura glow, and chat column prism rails.",
+  "version": "1.2.0",
+  "description": "Pure-native Google Antigravity UI theme plugin inspired by Obsidian Prism: 4 paired Dark & Light themes (Obsidian Dark, Warm Charcoal, Daylight Crystal, Warm Alabaster), WCAG AA syntax palettes, animated ASCII ripple & optical nebula Home wallpapers, subtle conv-aura glow, and chat column prism rails.",
   "author": {
     "name": "Gucciy69",
     "url": "https://github.com/Gucciy69"

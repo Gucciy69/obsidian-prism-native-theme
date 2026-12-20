@@ -44,9 +44,9 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-warm-charcoal.svg",
+      "src": "assets/home-warm-charcoal.webp",
       "rendering": "auto",
-      "opacity": 0.72
+      "opacity": 0.9
     },
     "chat": {
       "src": "assets/chat-warm-charcoal.svg",

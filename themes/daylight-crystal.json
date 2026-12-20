@@ -44,9 +44,9 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-daylight-crystal.svg",
+      "src": "assets/home-daylight-crystal.webp",
       "rendering": "auto",
-      "opacity": 0.7
+      "opacity": 0.9
     },
     "chat": {
       "src": "assets/chat-daylight-crystal.svg",
