@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .aura-top { animation: auraPulseA 19s ease-in-out infinite; transform-origin: 800px 120px; }
+      .aura-side { animation: auraPulseB 23s ease-in-out infinite; transform-origin: 800px 560px; }
+      @keyframes auraPulseA {
+        0%, 100% { opacity: 0.72; transform: scale(1) translateY(0px); }
+        50% { opacity: 1; transform: scale(1.04) translateY(-5px); }
+      }
+      @keyframes auraPulseB {
+        0%, 100% { opacity: 0.65; transform: scale(1) translateX(0px); }
+        50% { opacity: 0.95; transform: scale(1.03) translateX(7px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .aura-top, .aura-side { animation: none; }
+      }
+    </style>
+
+    <radialGradient id="topSun" cx="22%" cy="6%" r="48%">
+      <stop offset="0%" stop-color="#E89A68" stop-opacity="0.15"/>
+      <stop offset="48%" stop-color="#F2C48D" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F6F4EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="topOchre" cx="80%" cy="8%" r="46%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.12"/>
+      <stop offset="52%" stop-color="#F2C48D" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#F6F4EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bottomPorcelain" cx="50%" cy="96%" r="54%">
+      <stop offset="0%" stop-color="#E07A56" stop-opacity="0.11"/>
+      <stop offset="46%" stop-color="#F2C48D" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#F6F4EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F6F4EE"/>
+
+  <g class="aura-top">
+    <ellipse cx="320" cy="60" rx="660" ry="320" fill="url(#topSun)"/>
+    <ellipse cx="1290" cy="80" rx="640" ry="310" fill="url(#topOchre)"/>
+  </g>
+
+  <g class="aura-side">
+    <ellipse cx="800" cy="870" rx="780" ry="260" fill="url(#bottomPorcelain)"/>
+  </g>
+</svg>

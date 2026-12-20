@@ -1,0 +1,62 @@
+{
+  "id": "warm-alabaster",
+  "label": "Obsidian Prism Warm",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F4EE",
+    "foreground": "#1C1814",
+    "primary": "#B8512D",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#A84420",
+    "sidebar": "#EBE6DC",
+    "card": "#FFFFFF",
+    "homeGlow": "#D9775716",
+    "border": "#2A20141D",
+    "cardBorder": "#2A201428",
+    "sidebarStrong": "#E2DACB",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#2A201433",
+    "cardBorderStrong": "#2A201444",
+    "link": "#B54D28",
+    "success": "#15803D",
+    "warning": "#B45309",
+    "error": "#DC2626"
+  },
+  "syntax": {
+    "comment": "#6B6155",
+    "punctuation": "#574E44",
+    "property": "#9A3412",
+    "deleted": "#DC2626",
+    "inserted": "#15803D",
+    "tag": "#B91C1C",
+    "constant": "#B45309",
+    "number": "#A16207",
+    "string": "#15803D",
+    "attrName": "#7E22CE",
+    "builtin": "#1D4ED8",
+    "operator": "#B54D28",
+    "variable": "#1C1814",
+    "attrValue": "#15803D",
+    "keyword": "#B54D28",
+    "function": "#1E40AF",
+    "className": "#9A3412",
+    "regex": "#0F766E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-warm-alabaster.svg",
+      "rendering": "auto",
+      "opacity": 0.7
+    },
+    "chat": {
+      "src": "assets/chat-warm-alabaster.svg",
+      "rendering": "auto",
+      "opacity": 0.5
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-warm-alabaster.svg",
+      "rendering": "auto",
+      "opacity": 0.46
+    }
+  }
+}

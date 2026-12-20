@@ -1,0 +1,62 @@
+{
+  "id": "obsidian-dark",
+  "label": "Obsidian Prism",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0B0E",
+    "foreground": "#F2F2F5",
+    "primary": "#669DF6",
+    "primaryForeground": "#09090B",
+    "codeForeground": "#7CE2FF",
+    "sidebar": "#09090B",
+    "card": "#141418",
+    "homeGlow": "#4285F41A",
+    "border": "#DAE4FF14",
+    "cardBorder": "#DAE4FF1F",
+    "sidebarStrong": "#060608",
+    "cardStrong": "#1A1C24",
+    "borderStrong": "#DAE4FF2E",
+    "cardBorderStrong": "#DAE4FF3D",
+    "link": "#8AB4F8",
+    "success": "#50A37B",
+    "warning": "#F2B84B",
+    "error": "#F0645C"
+  },
+  "syntax": {
+    "comment": "#848A9E",
+    "punctuation": "#9BA3B8",
+    "property": "#7CC4FA",
+    "deleted": "#F0645C",
+    "inserted": "#5BC994",
+    "tag": "#F27D72",
+    "constant": "#F2B84B",
+    "number": "#F6BD60",
+    "string": "#6DD5A3",
+    "attrName": "#B594F6",
+    "builtin": "#5CC6FC",
+    "operator": "#8AB4F8",
+    "variable": "#E4E8F5",
+    "attrValue": "#6DD5A3",
+    "keyword": "#B594F6",
+    "function": "#669DF6",
+    "className": "#F2B84B",
+    "regex": "#5CE1E6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-obsidian-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    },
+    "chat": {
+      "src": "assets/chat-obsidian-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.52
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-obsidian-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.48
+    }
+  }
+}

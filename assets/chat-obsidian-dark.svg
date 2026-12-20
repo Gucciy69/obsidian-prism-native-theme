@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .aura-top { animation: auraPulseA 18s ease-in-out infinite; transform-origin: 800px 120px; }
+      .aura-side { animation: auraPulseB 22s ease-in-out infinite; transform-origin: 800px 560px; }
+      @keyframes auraPulseA {
+        0%, 100% { opacity: 0.72; transform: scale(1) translateY(0px); }
+        50% { opacity: 1; transform: scale(1.04) translateY(-6px); }
+      }
+      @keyframes auraPulseB {
+        0%, 100% { opacity: 0.65; transform: scale(1) translateX(0px); }
+        50% { opacity: 0.96; transform: scale(1.03) translateX(8px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .aura-top, .aura-side { animation: none; }
+      }
+    </style>
+
+    <radialGradient id="topCobalt" cx="22%" cy="6%" r="48%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#5CC6FC" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="topIris" cx="80%" cy="8%" r="46%">
+      <stop offset="0%" stop-color="#9B72CB" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#4285F4" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bottomPrism" cx="50%" cy="96%" r="54%">
+      <stop offset="0%" stop-color="#5CC6FC" stop-opacity="0.13"/>
+      <stop offset="38%" stop-color="#9B72CB" stop-opacity="0.06"/>
+      <stop offset="72%" stop-color="#FBBC04" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bottomWarmEdge" cx="84%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#EA4335" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#FBBC04" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0B0B0E"/>
+
+  <g class="aura-top">
+    <ellipse cx="320" cy="60" rx="660" ry="320" fill="url(#topCobalt)"/>
+    <ellipse cx="1290" cy="80" rx="640" ry="310" fill="url(#topIris)"/>
+  </g>
+
+  <g class="aura-side">
+    <ellipse cx="800" cy="870" rx="780" ry="260" fill="url(#bottomPrism)"/>
+    <ellipse cx="1340" cy="790" rx="480" ry="240" fill="url(#bottomWarmEdge)"/>
+  </g>
+</svg>
